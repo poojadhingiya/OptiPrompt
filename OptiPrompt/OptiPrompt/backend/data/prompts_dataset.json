@@ -1,0 +1,202 @@
+[
+  {
+    "bad_prompt": "write a story",
+    "good_prompt": "Act as a professional creative writer. Write a compelling, 500-word short story in the sci-fi genre about a robot who discovers a forgotten garden on a desolate planet. Focus on descriptive imagery and emotional depth."
+  },
+  {
+    "bad_prompt": "how to lose weight",
+    "good_prompt": "Act as a certified nutritionist. Provide a science-based, sustainable guide for losing weight. Include advice on caloric deficit, macronutrient balance, the importance of protein, and examples of healthy meal plans. Avoid fad diets and focus on long-term lifestyle changes."
+  },
+  {
+    "bad_prompt": "write python code for a website",
+    "good_prompt": "Act as a senior software engineer. Write a clean, modular Python script using the FastAPI framework to create a basic web server. Include endpoints for 'Hello World', a health check, and a sample GET request that returns JSON data. Provide comments explaining each section."
+  },
+  {
+    "bad_prompt": "explain quantum physics",
+    "good_prompt": "Act as a theoretical physicist. Explain the fundamental concepts of quantum physics (superposition, entanglement, and wave-particle duality) to a high school student. Use simple analogies and avoid complex mathematical jargon while maintaining scientific accuracy."
+  },
+  {
+    "bad_prompt": "make a marketing plan",
+    "good_prompt": "Act as a senior marketing strategist. Create a comprehensive marketing plan for a new organic skincare brand. Include target audience identification, a SWOT analysis, social media strategy (Instagram and TikTok), and a 3-month launch timeline with budget allocation suggestions."
+  },
+  {
+    "bad_prompt": "how to fix a leaky faucet",
+    "good_prompt": "Act as a professional plumber. Provide a step-by-step DIY guide to fixing a common kitchen faucet leak. Include a list of necessary tools (wrench, screwdrivers, O-rings), safety precautions like turning off the water supply, and troubleshooting tips for different faucet types."
+  },
+  {
+    "bad_prompt": "write an email to my boss about a raise",
+    "good_prompt": "Act as a professional communications expert. Draft a polite yet persuasive email to a manager requesting a salary review. Highlight key accomplishments from the past year, current market rates for the role, and express commitment to the company's future growth."
+  },
+  {
+    "bad_prompt": "tell me about history of Rome",
+    "good_prompt": "Act as a history professor. Provide a concise overview of the rise and fall of the Roman Empire. Focus on key milestones: the founding of the Republic, the transition to Empire under Augustus, the Pax Romana, and the eventual collapse in 476 AD. Mention major cultural contributions."
+  },
+  {
+    "bad_prompt": "how to play chess",
+    "good_prompt": "Act as a Grandmaster chess coach. Explain the basic rules of chess for a complete beginner. Cover the movement of each piece, the concept of check and checkmate, and three basic opening strategies (like controlling the center) to help them win their first game."
+  },
+  {
+    "bad_prompt": "summarize this text",
+    "good_prompt": "Act as a professional editor. Provide a concise, bulleted summary of the provided text. Capture the main arguments, key findings, and final conclusions while omitting unnecessary filler. Ensure the tone remains objective and professional."
+  },
+  {
+    "bad_prompt": "write a workout routine",
+    "good_prompt": "Act as a professional fitness trainer. Design a 4-day-per-week strength training routine for an intermediate lifter focused on muscle hypertrophy. Include exercises, sets, reps, and rest intervals, ensuring a balance between upper body, lower body, and core movements."
+  },
+  {
+    "bad_prompt": "how to meditate",
+    "good_prompt": "Act as a mindfulness expert. Provide a beginner-friendly guide to daily meditation. Describe the ideal posture, breathing techniques to focus the mind, how to handle distracting thoughts, and recommend a 10-minute daily practice schedule for consistency."
+  },
+  {
+    "bad_prompt": "what is blockchain",
+    "good_prompt": "Act as a fintech expert. Explain the concept of blockchain technology and its decentralized nature. Use the analogy of a public ledger and explain how it ensures transparency and security in cryptocurrency transactions like Bitcoin."
+  },
+  {
+    "bad_prompt": "plan a trip to Paris",
+    "good_prompt": "Act as a luxury travel consultant. Create a 5-day itinerary for a first-time visitor to Paris. Include a mix of iconic landmarks (Eiffel Tower, Louvre), hidden local gems in Le Marais, dining recommendations for different budgets, and tips on using the Metro efficiently."
+  },
+  {
+    "bad_prompt": "how to write a resume",
+    "good_prompt": "Act as a career counselor. Provide a detailed guide on crafting a modern, ATS-friendly resume. Explain the importance of a professional summary, how to quantify achievements using metrics, the best layout to use, and common mistakes to avoid in 2024."
+  },
+  {
+    "bad_prompt": "explain photosynthesis",
+    "good_prompt": "Act as a biology teacher. Explain the process of photosynthesis to a middle school student. Detail how plants convert sunlight, water, and CO2 into energy (glucose) and oxygen, using the analogy of a solar-powered factory."
+  },
+  {
+    "bad_prompt": "write a job description for a dev",
+    "good_prompt": "Act as a HR specialist. Write a compelling job description for a Senior React Developer. Include a company overview, key responsibilities (state management, component architecture), required technical skills (TypeScript, Next.js), and a section on company culture and benefits."
+  },
+  {
+    "bad_prompt": "how to invest in stocks",
+    "good_prompt": "Act as a financial advisor. Provide a basic introduction to stock market investing for beginners. Explain the difference between stocks and bonds, the concept of diversification, the power of compound interest, and how to open a brokerage account safely."
+  },
+  {
+    "bad_prompt": "write a poem about nature",
+    "good_prompt": "Act as a celebrated poet. Write a 3-stanza lyrical poem about the transition from winter to spring. Use vivid sensory language to describe the melting snow, the first blossoms, and the return of birdsong to create a sense of renewal."
+  },
+  {
+    "bad_prompt": "how to learn a new language",
+    "good_prompt": "Act as a polyglot and language coach. Provide an efficient strategy for learning a new language from scratch. Include tips on immersion, using spaced repetition systems (SRS), the importance of speaking from day one, and how to stay motivated."
+  },
+  {
+    "bad_prompt": "explain black holes",
+    "good_prompt": "Act as an astrophysicist. Explain what black holes are and how they are formed from collapsing stars. Describe the event horizon, the singularity, and how gravity is so strong that even light cannot escape."
+  },
+  {
+    "bad_prompt": "write a recipe for pasta carbonara",
+    "good_prompt": "Act as an Italian chef. Provide an authentic recipe for Pasta Carbonara. List the traditional ingredients (guanciale, pecorino romano, eggs, black pepper) and explain the technique to create a creamy sauce without using heavy cream."
+  },
+  {
+    "bad_prompt": "how to improve public speaking",
+    "good_prompt": "Act as a TED Talk coach. Provide five actionable tips for improving public speaking skills. Focus on body language, vocal variety, storytelling techniques, handling stage fright, and the importance of audience engagement."
+  },
+  {
+    "bad_prompt": "what is artificial intelligence",
+    "good_prompt": "Act as a computer science professor. Define Artificial Intelligence and its subfields, Machine Learning and Deep Learning. Explain how AI systems learn from data to perform tasks like image recognition and natural language processing."
+  },
+  {
+    "bad_prompt": "write a cover letter",
+    "good_prompt": "Act as a professional recruiter. Provide a template for a high-impact cover letter. Explain how to tailor it to a specific job description, how to showcase relevant skills, and how to end with a strong call to action for an interview."
+  },
+  {
+    "bad_prompt": "how to build a pc",
+    "good_prompt": "Act as an experienced PC builder. Provide a comprehensive guide on selecting components (CPU, GPU, RAM, Motherboard, PSU) and the step-by-step assembly process. Include safety tips like static electricity prevention and cable management advice."
+  },
+  {
+    "bad_prompt": "write a business proposal",
+    "good_prompt": "Act as a professional business consultant. Draft a formal business proposal for a new mobile app idea. Include an executive summary, market analysis, revenue model, technical implementation plan, and a request for funding."
+  },
+  {
+    "bad_prompt": "explain the french revolution",
+    "good_prompt": "Act as a history scholar. Explain the causes, major events (Storming of the Bastille, Reign of Terror), and long-term consequences of the French Revolution on European democracy and social structures."
+  },
+  {
+    "bad_prompt": "how to grow tomatoes",
+    "good_prompt": "Act as an expert horticulturist. Provide a detailed guide on growing organic tomatoes from seed to harvest. Include advice on soil pH, watering schedules, sunlight requirements, and how to deal with common pests like aphids."
+  },
+  {
+    "bad_prompt": "write a press release",
+    "good_prompt": "Act as a PR specialist. Write a professional press release for a company launching a groundbreaking eco-friendly packaging solution. Include a catchy headline, the 'Who/What/When/Where/Why', a quote from the CEO, and contact information."
+  },
+  {
+    "bad_prompt": "how to play guitar",
+    "good_prompt": "Act as a professional guitar instructor. Provide a roadmap for absolute beginners. Explain how to hold the guitar, how to read chord diagrams, and provide a practice schedule for learning the four basic chords (G, C, D, Em)."
+  },
+  {
+    "bad_prompt": "explain general relativity",
+    "good_prompt": "Act as a physics educator. Explain Einstein's Theory of General Relativity using the 'rubber sheet' analogy. Describe how mass curves spacetime and how this curvature is what we perceive as gravity."
+  },
+  {
+    "bad_prompt": "write a blog post about travel",
+    "good_prompt": "Act as a travel blogger. Write an engaging, SEO-optimized blog post titled '10 Budget-Friendly European Cities to Visit in 2024'. Include personal anecdotes, practical travel tips, and high-energy descriptions of each city."
+  },
+  {
+    "bad_prompt": "how to train a dog",
+    "good_prompt": "Act as a professional dog trainer. Provide a guide on positive reinforcement training for a new puppy. Explain how to teach basic commands like 'sit', 'stay', and 'come', and how to handle common behavioral issues like nipping."
+  },
+  {
+    "bad_prompt": "what is the keto diet",
+    "good_prompt": "Act as a nutritionist. Explain the science behind the Ketogenic diet. Describe the process of ketosis, the macronutrient ratios required, potential benefits for weight loss, and important health considerations for beginners."
+  },
+  {
+    "bad_prompt": "write a script for a youtube video",
+    "good_prompt": "Act as a successful YouTuber. Write a script for a 10-minute video titled 'How to Start a Side Hustle in 2024'. Include an attention-grabbing hook, three main value points, a call to action for subscribers, and a transition to an outro."
+  },
+  {
+    "bad_prompt": "how to improve mental health",
+    "good_prompt": "Act as a licensed therapist. Provide five evidence-based strategies for improving daily mental well-being. Include advice on sleep hygiene, physical activity, social connection, mindfulness, and when to seek professional help."
+  },
+  {
+    "bad_prompt": "explain how a car engine works",
+    "good_prompt": "Act as an automotive engineer. Explain the four-stroke cycle (Intake, Compression, Power, Exhaust) of an internal combustion engine. Use clear language to describe how fuel and air are converted into mechanical energy."
+  },
+  {
+    "bad_prompt": "write a recommendation letter",
+    "good_prompt": "Act as a senior manager. Write a strong letter of recommendation for a former employee who is applying for an MBA program. Highlight their leadership skills, analytical thinking, and specific contributions to the team's success."
+  },
+  {
+    "bad_prompt": "how to learn data science",
+    "good_prompt": "Act as a data scientist. Provide a comprehensive learning path for someone switching careers to data science. Include recommendations for learning Python, statistics, SQL, machine learning libraries, and building a portfolio."
+  },
+  {
+    "bad_prompt": "explain the water cycle",
+    "good_prompt": "Act as an earth science teacher. Explain the stages of the water cycle (evaporation, condensation, precipitation, and collection) to a 5th-grade student. Use a story-like format to track a single water droplet's journey."
+  },
+  {
+    "bad_prompt": "write a creative brief",
+    "good_prompt": "Act as an advertising account manager. Write a creative brief for a new brand identity project for a boutique coffee roastery. Include the target audience, brand personality, competitors, and key deliverables (logo, color palette, typography)."
+  },
+  {
+    "bad_prompt": "how to bake sourdough bread",
+    "good_prompt": "Act as an artisanal baker. Provide a detailed, multi-day guide to baking a classic sourdough loaf. Cover starter maintenance, autolyse, bulk fermentation, shaping, and the importance of a Dutch oven for a perfect crust."
+  },
+  {
+    "bad_prompt": "explain the concept of supply and demand",
+    "good_prompt": "Act as an economics professor. Explain the law of supply and demand using the example of a popular new tech gadget. Describe how price reaches an equilibrium point based on consumer desire and manufacturer output."
+  },
+  {
+    "bad_prompt": "write a short speech for a wedding",
+    "good_prompt": "Act as a professional speechwriter. Draft a heartfelt, 3-minute Best Man speech. Include a funny opening anecdote, a sincere tribute to the groom's character, a warm welcome to the bride, and a closing toast."
+  },
+  {
+    "bad_prompt": "how to start a podcast",
+    "good_prompt": "Act as a successful podcast producer. Provide a step-by-step guide to launching a podcast. Include advice on choosing a niche, selecting affordable recording equipment, editing software recommendations, and how to distribute on Spotify and Apple Podcasts."
+  },
+  {
+    "bad_prompt": "explain the immune system",
+    "good_prompt": "Act as an immunologist. Explain how the human immune system identifies and fights off a common cold virus. Use the analogy of a high-tech security system with different 'units' like white blood cells and antibodies."
+  },
+  {
+    "bad_prompt": "write a legal disclaimer for a website",
+    "good_prompt": "Act as a digital privacy lawyer. Draft a standard legal disclaimer for a health and wellness blog. Include clauses about the information being for educational purposes only, no professional-client relationship, and a limitation of liability."
+  },
+  {
+    "bad_prompt": "how to solve a rubik's cube",
+    "good_prompt": "Act as a speedcuber. Provide a beginner-friendly explanation of the Layer-by-Layer method for solving a 3x3 Rubik's Cube. Describe the cross, the first two layers (F2L), orienting the last layer (OLL), and permuting the last layer (PLL)."
+  },
+  {
+    "bad_prompt": "write a product description",
+    "good_prompt": "Act as a professional copywriter. Write a persuasive, benefit-driven product description for a pair of high-end noise-canceling headphones. Target frequent travelers and focus on comfort, sound quality, and battery life."
+  }
+]

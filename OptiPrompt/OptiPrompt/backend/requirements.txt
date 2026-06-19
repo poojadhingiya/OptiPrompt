@@ -1,0 +1,12 @@
+fastapi
+uvicorn
+pydantic
+chromadb
+sentence-transformers
+transformers
+torch
+evaluate
+rouge_score
+accelerate
+peft
+bitsandbytes
